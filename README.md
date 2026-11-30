@@ -12,7 +12,7 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 0.4h | 18h | 80.4h | ~1545h* |
+| Screen time (Mac) | 0.4h | 18h | 80.8h | ~1475h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
 | Interactive human attention | 0.1h | 8.8h | 15.5h | 15.5h |
 | Interactive AI generation | 1.0h | 16.0h | 25.5h | 25.5h |
@@ -72,7 +72,7 @@ _6,826.3M total tokens processed. 96.7% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-11-30 07:08 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-11-30 08:12 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
