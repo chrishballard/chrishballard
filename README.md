@@ -19,7 +19,7 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 6.2h | 40.8h | 40.8h |
 | Additive observed work | 1.1h | 31.0h | 81.8h | 81.8h |
-| Interactive sessions | 5 | 19 | 21 | 21 |
+| Interactive sessions | 6 | 20 | 22 | 22 |
 | Worker sessions | 9 | 274 | 634 | 634 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
@@ -36,25 +36,25 @@ _AI session 365-day totals cover 12 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 33,040 | 249K | 18.2M | 6,754.0M | 212.5M | 96.9% | 492 | 135.2h |
+| claude-opus-5-5 | 33,161 | 249K | 18.3M | 6,772.4M | 213.7M | 96.9% | 493 | 135.7h |
 | claude-sonnet-5-5 | 1,568 | 3K | 744K | 123.1M | 11.7M | 91.3% | 155 | 9.7h |
-| claude-haiku-5-5 | 62 | 248 | 451K | 0 | 5.3M | 0.0% | 22 | 1.5h |
+| claude-haiku-5-5 | 64 | 256 | 470K | 0 | 5.5M | 0.0% | 22 | 1.5h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
-| **Total** | **34,671** | **253K** | **19.4M** | **6,877.1M** | **229.7M** | **96.8%** | **655** | **146.4h** |
+| **Total** | **34,794** | **253K** | **19.5M** | **6,895.5M** | **231.0M** | **96.8%** | **656** | **146.9h** |
 
-_7,126.5M total tokens processed. 96.8% cache hit rate._
+_7,146.3M total tokens processed. 96.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 33,040 | 249K | 18.2M | 6,754.0M | 212.5M | 96.9% | 492 | 135.2h |
+| claude-opus-5-5 | 33,162 | 249K | 18.3M | 6,772.5M | 213.7M | 96.9% | 493 | 135.7h |
 | claude-sonnet-5-5 | 1,568 | 3K | 744K | 123.1M | 11.7M | 91.3% | 155 | 9.7h |
-| claude-haiku-5-5 | 62 | 248 | 451K | 0 | 5.3M | 0.0% | 22 | 1.5h |
+| claude-haiku-5-5 | 64 | 256 | 470K | 0 | 5.5M | 0.0% | 22 | 1.5h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
-| **Total** | **34,671** | **253K** | **19.4M** | **6,877.1M** | **229.7M** | **96.8%** | **655** | **146.4h** |
+| **Total** | **34,795** | **253K** | **19.5M** | **6,895.6M** | **231.0M** | **96.8%** | **656** | **146.9h** |
 
-_7,126.5M total tokens processed. 96.8% cache hit rate._
+_7,146.5M total tokens processed. 96.8% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -72,7 +72,7 @@ _7,126.5M total tokens processed. 96.8% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-01 01:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-01 03:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
