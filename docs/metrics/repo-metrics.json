@@ -1,0 +1,73 @@
+{
+  "schema": "aidevops.repo-metrics.v1",
+  "schema_version": 1,
+  "generated_at": "2026-12-01T20:15:39Z",
+  "tool": {
+    "name": "aidevops repo-metrics",
+    "version": "1.0.0"
+  },
+  "repo": {
+    "name": "chrishballard",
+    "slug": "chrishballard/chrishballard"
+  },
+  "summary": {
+    "source_files": 18,
+    "code": 834,
+    "comments": 32,
+    "blanks": 275,
+    "languages": 4,
+    "dependencies": 0
+  },
+  "languages": [
+    {
+      "name": "Markdown",
+      "files": 12,
+      "code": 666,
+      "comments": 0,
+      "blanks": 268,
+      "percentage": 79.86,
+      "color": "#083fa1"
+    },
+    {
+      "name": "SVG",
+      "files": 3,
+      "code": 71,
+      "comments": 0,
+      "blanks": 0,
+      "percentage": 8.51,
+      "color": "#6e7781"
+    },
+    {
+      "name": "JSON",
+      "files": 1,
+      "code": 60,
+      "comments": 0,
+      "blanks": 0,
+      "percentage": 7.19,
+      "color": "#292929"
+    },
+    {
+      "name": "YAML",
+      "files": 2,
+      "code": 37,
+      "comments": 32,
+      "blanks": 7,
+      "percentage": 4.44,
+      "color": "#cb171e"
+    }
+  ],
+  "dependencies": {
+    "direct": 0,
+    "runtime": 0,
+    "dev": 0,
+    "locked": 0,
+    "total": 0,
+    "ecosystems": [],
+    "manifests": []
+  },
+  "refresh": {
+    "default_policy": "weekly scheduled refresh plus manual runs; skip generated outputs younger than 24h in managed workflows",
+    "cost_profile": "fast local git/unignored-file scan; no network by default",
+    "top_languages": 6
+  }
+}
