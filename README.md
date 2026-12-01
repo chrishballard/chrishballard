@@ -36,25 +36,25 @@ _AI session 365-day totals cover 13 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 33,786 | 251K | 18.5M | 6,880.1M | 218.5M | 96.9% | 493 | 138.4h |
+| claude-opus-5-5 | 33,880 | 251K | 18.6M | 6,896.6M | 219.0M | 96.9% | 493 | 138.7h |
 | claude-sonnet-5-5 | 1,604 | 3K | 762K | 127.0M | 12.2M | 91.2% | 159 | 9.9h |
-| claude-haiku-5-5 | 72 | 288 | 563K | 0 | 6.1M | 0.0% | 23 | 1.7h |
+| claude-haiku-5-5 | 73 | 292 | 580K | 0 | 6.2M | 0.0% | 23 | 1.8h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
-| **Total** | **35,463** | **254K** | **19.9M** | **7,007.1M** | **237.0M** | **96.7%** | **661** | **150.1h** |
+| **Total** | **35,558** | **255K** | **19.9M** | **7,023.7M** | **237.6M** | **96.7%** | **661** | **150.4h** |
 
-_7,264.4M total tokens processed. 96.7% cache hit rate._
+_7,281.5M total tokens processed. 96.7% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 33,786 | 251K | 18.5M | 6,880.1M | 218.5M | 96.9% | 493 | 138.4h |
+| claude-opus-5-5 | 33,880 | 251K | 18.6M | 6,896.6M | 219.0M | 96.9% | 493 | 138.7h |
 | claude-sonnet-5-5 | 1,604 | 3K | 762K | 127.0M | 12.2M | 91.2% | 159 | 9.9h |
-| claude-haiku-5-5 | 72 | 288 | 563K | 0 | 6.1M | 0.0% | 23 | 1.7h |
+| claude-haiku-5-5 | 73 | 292 | 580K | 0 | 6.2M | 0.0% | 23 | 1.8h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
-| **Total** | **35,463** | **254K** | **19.9M** | **7,007.1M** | **237.0M** | **96.7%** | **661** | **150.1h** |
+| **Total** | **35,558** | **255K** | **19.9M** | **7,023.7M** | **237.6M** | **96.7%** | **661** | **150.4h** |
 
-_7,264.4M total tokens processed. 96.7% cache hit rate._
+_7,281.5M total tokens processed. 96.7% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -72,7 +72,7 @@ _7,264.4M total tokens processed. 96.7% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-01 08:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-01 18:16 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
