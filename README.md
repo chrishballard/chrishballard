@@ -36,15 +36,15 @@ This project was created and is maintained with
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 8.2h | 17.8h | 89h | ~1547h* |
+| Screen time (Mac) | 12.7h | 23.2h | 89h | ~1547h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 5.0h | 8.8h | 20.5h | 20.5h |
-| Interactive AI generation | 13.7h | 22.2h | 39.2h | 39.2h |
+| Interactive human attention | 7.9h | 13.3h | 28.4h | 28.4h |
+| Interactive AI generation | 13.4h | 29.9h | 52.5h | 52.5h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 0.9h | 4.9h | 41.7h | 41.7h |
-| Additive observed work | 19.5h | 36.0h | 101.3h | 101.3h |
-| Interactive sessions | 17 | 24 | 34 | 34 |
-| Worker sessions | 52 | 256 | 677 | 677 |
+| Worker/headless AI generation | 4.2h | 7.9h | 45.9h | 45.9h |
+| Additive observed work | 25.5h | 51.1h | 126.8h | 126.8h |
+| Interactive sessions | 16 | 19 | 34 | 34 |
+| Worker sessions | 38 | 181 | 677 | 677 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -54,33 +54,33 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 13 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 14 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 36,067 | 255K | 19.5M | 7,238.9M | 233.7M | 96.9% | 505 | 150.3h |
+| claude-opus-5-5 | 36,396 | 256K | 19.6M | 7,294.8M | 235.1M | 96.9% | 505 | 151.4h |
 | claude-sonnet-5-5 | 2,120 | 4K | 1.1M | 176.6M | 16.8M | 91.3% | 194 | 13.6h |
-| claude-haiku-5-5 | 100 | 400 | 799K | 2K | 9.1M | 0.0% | 34 | 2.5h |
+| claude-haiku-5-5 | 104 | 416 | 849K | 2K | 9.4M | 0.0% | 34 | 2.6h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **38,289** | **261K** | **21.4M** | **7,415.6M** | **259.8M** | **96.6%** | **710** | **166.4h** |
+| **Total** | **38,622** | **261K** | **21.6M** | **7,471.5M** | **261.5M** | **96.6%** | **710** | **167.6h** |
 
-_7,697.1M total tokens processed. 96.6% cache hit rate._
+_7,754.9M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 36,067 | 255K | 19.5M | 7,238.9M | 233.7M | 96.9% | 505 | 150.3h |
+| claude-opus-5-5 | 36,396 | 256K | 19.6M | 7,294.8M | 235.1M | 96.9% | 505 | 151.4h |
 | claude-sonnet-5-5 | 2,120 | 4K | 1.1M | 176.6M | 16.8M | 91.3% | 194 | 13.6h |
-| claude-haiku-5-5 | 100 | 400 | 799K | 2K | 9.1M | 0.0% | 34 | 2.5h |
+| claude-haiku-5-5 | 104 | 416 | 849K | 2K | 9.4M | 0.0% | 34 | 2.6h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **38,289** | **261K** | **21.4M** | **7,415.6M** | **259.8M** | **96.6%** | **710** | **166.4h** |
+| **Total** | **38,622** | **261K** | **21.6M** | **7,471.5M** | **261.5M** | **96.6%** | **710** | **167.6h** |
 
-_7,697.1M total tokens processed. 96.6% cache hit rate._
+_7,754.9M total tokens processed. 96.6% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -98,7 +98,7 @@ _7,697.1M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-02 06:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-02 07:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
