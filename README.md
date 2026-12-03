@@ -43,8 +43,8 @@ This project was created and is maintained with
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 4.2h | 7.9h | 45.9h | 45.9h |
 | Additive observed work | 25.5h | 51.1h | 126.8h | 126.8h |
-| Interactive sessions | 28 | 31 | 46 | 46 |
-| Worker sessions | 46 | 189 | 685 | 685 |
+| Interactive sessions | 29 | 32 | 47 | 47 |
+| Worker sessions | 54 | 197 | 693 | 693 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -60,27 +60,27 @@ _AI session 365-day totals cover 14 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 38,419 | 260K | 20.5M | 7,610.3M | 244.5M | 96.9% | 517 | 160.0h |
-| claude-sonnet-5-5 | 2,186 | 4K | 1.1M | 181.7M | 18.5M | 90.8% | 202 | 13.9h |
-| claude-haiku-5-5 | 127 | 508 | 1.0M | 3K | 11.2M | 0.0% | 43 | 3.2h |
+| claude-opus-5-5 | 38,442 | 260K | 20.5M | 7,613.1M | 244.7M | 96.9% | 518 | 160.0h |
+| claude-sonnet-5-5 | 2,395 | 5K | 1.3M | 208.8M | 21.8M | 90.5% | 210 | 14.7h |
+| claude-haiku-5-5 | 138 | 552 | 1.0M | 11K | 11.8M | 0.1% | 51 | 3.4h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **40,734** | **266K** | **22.7M** | **7,792.0M** | **274.4M** | **96.6%** | **730** | **177.0h** |
+| **Total** | **40,977** | **266K** | **22.9M** | **7,821.9M** | **278.4M** | **96.6%** | **739** | **178.1h** |
 
-_8,089.5M total tokens processed. 96.6% cache hit rate._
+_8,123.6M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 38,419 | 260K | 20.5M | 7,610.3M | 244.5M | 96.9% | 517 | 160.0h |
-| claude-sonnet-5-5 | 2,186 | 4K | 1.1M | 181.7M | 18.5M | 90.8% | 202 | 13.9h |
-| claude-haiku-5-5 | 127 | 508 | 1.0M | 3K | 11.2M | 0.0% | 43 | 3.2h |
+| claude-opus-5-5 | 38,442 | 260K | 20.5M | 7,613.1M | 244.7M | 96.9% | 518 | 160.0h |
+| claude-sonnet-5-5 | 2,395 | 5K | 1.3M | 208.8M | 21.8M | 90.5% | 210 | 14.7h |
+| claude-haiku-5-5 | 138 | 552 | 1.0M | 11K | 11.8M | 0.1% | 51 | 3.4h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **40,734** | **266K** | **22.7M** | **7,792.0M** | **274.4M** | **96.6%** | **730** | **177.0h** |
+| **Total** | **40,977** | **266K** | **22.9M** | **7,821.9M** | **278.4M** | **96.6%** | **739** | **178.1h** |
 
-_8,089.5M total tokens processed. 96.6% cache hit rate._
+_8,123.6M total tokens processed. 96.6% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -98,7 +98,7 @@ _8,089.5M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 02:24 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 03:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
