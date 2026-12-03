@@ -36,7 +36,7 @@ This project was created and is maintained with
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 11.1h | 32.5h | 101.7h | ~1687h* |
+| Screen time (Mac) | 11.1h | 32.4h | 112.8h | ~1790h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
 | Interactive human attention | 5.1h | 18.1h | 33.5h | 33.5h |
 | Interactive AI generation | 11.6h | 39.7h | 64.2h | 64.2h |
@@ -98,7 +98,7 @@ _8,225.3M total tokens processed. 96.5% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 07:04 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 08:05 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
