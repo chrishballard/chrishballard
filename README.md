@@ -36,15 +36,15 @@ This project was created and is maintained with
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 12.7h | 23.1h | 101.7h | ~1687h* |
+| Screen time (Mac) | 11.1h | 32.5h | 101.7h | ~1687h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 7.9h | 13.3h | 28.4h | 28.4h |
-| Interactive AI generation | 13.4h | 29.9h | 52.5h | 52.5h |
+| Interactive human attention | 5.1h | 18.1h | 33.5h | 33.5h |
+| Interactive AI generation | 11.6h | 39.7h | 64.2h | 64.2h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 4.2h | 7.9h | 45.9h | 45.9h |
-| Additive observed work | 25.5h | 51.1h | 126.8h | 126.8h |
-| Interactive sessions | 32 | 35 | 50 | 50 |
-| Worker sessions | 60 | 203 | 699 | 699 |
+| Worker/headless AI generation | 2.0h | 8.4h | 47.9h | 47.9h |
+| Additive observed work | 18.7h | 66.2h | 145.5h | 145.5h |
+| Interactive sessions | 18 | 34 | 50 | 50 |
+| Worker sessions | 22 | 136 | 699 | 699 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -54,7 +54,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 14 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 15 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -98,7 +98,7 @@ _8,225.3M total tokens processed. 96.5% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 05:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 07:04 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
