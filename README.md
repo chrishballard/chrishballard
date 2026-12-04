@@ -36,15 +36,15 @@ This project was created and is maintained with
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 11.1h | 32.4h | 112.8h | ~1790h* |
+| Screen time (Mac) | 11.1h | 43.6h | 112.8h | ~1790h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 5.1h | 18.1h | 33.5h | 33.5h |
-| Interactive AI generation | 11.6h | 39.7h | 64.2h | 64.2h |
+| Interactive human attention | 4.9h | 22.9h | 38.4h | 38.4h |
+| Interactive AI generation | 6.5h | 46.2h | 70.7h | 70.7h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 2.0h | 8.4h | 47.9h | 47.9h |
-| Additive observed work | 18.7h | 66.2h | 145.5h | 145.5h |
-| Interactive sessions | 24 | 40 | 56 | 56 |
-| Worker sessions | 27 | 141 | 704 | 704 |
+| Worker/headless AI generation | 0.1h | 7.2h | 48.0h | 48.0h |
+| Additive observed work | 11.5h | 76.3h | 157.1h | 157.1h |
+| Interactive sessions | 10 | 42 | 58 | 58 |
+| Worker sessions | 5 | 81 | 704 | 704 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -54,33 +54,33 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 15 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 16 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 40,368 | 264K | 21.3M | 7,923.4M | 253.9M | 96.9% | 528 | 167.7h |
+| claude-opus-5-5 | 40,502 | 265K | 21.4M | 7,939.8M | 254.5M | 96.9% | 530 | 168.5h |
 | claude-sonnet-5-5 | 2,604 | 5K | 1.5M | 231.0M | 24.2M | 90.5% | 219 | 15.4h |
 | claude-haiku-5-5 | 164 | 656 | 1.3M | 13K | 13.7M | 0.1% | 60 | 4.1h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **43,138** | **271K** | **24.2M** | **8,154.5M** | **292.1M** | **96.5%** | **759** | **187.2h** |
+| **Total** | **43,272** | **271K** | **24.2M** | **8,170.8M** | **292.7M** | **96.5%** | **761** | **188.0h** |
 
-_8,471.1M total tokens processed. 96.5% cache hit rate._
+_8,488.1M total tokens processed. 96.5% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 40,368 | 264K | 21.3M | 7,923.4M | 253.9M | 96.9% | 528 | 167.7h |
+| claude-opus-5-5 | 40,502 | 265K | 21.4M | 7,939.8M | 254.5M | 96.9% | 530 | 168.5h |
 | claude-sonnet-5-5 | 2,604 | 5K | 1.5M | 231.0M | 24.2M | 90.5% | 219 | 15.4h |
 | claude-haiku-5-5 | 164 | 656 | 1.3M | 13K | 13.7M | 0.1% | 60 | 4.1h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **43,138** | **271K** | **24.2M** | **8,154.5M** | **292.1M** | **96.5%** | **759** | **187.2h** |
+| **Total** | **43,272** | **271K** | **24.2M** | **8,170.8M** | **292.7M** | **96.5%** | **761** | **188.0h** |
 
-_8,471.1M total tokens processed. 96.5% cache hit rate._
+_8,488.1M total tokens processed. 96.5% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -98,7 +98,7 @@ _8,471.1M total tokens processed. 96.5% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-04 06:16 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-04 07:18 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
