@@ -1,7 +1,7 @@
 {
   "schema": "aidevops.repo-metrics.v1",
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:02:36Z",
+  "generated_at": "2026-12-06T00:00:59Z",
   "tool": {
     "name": "aidevops repo-metrics",
     "version": "1.0.0"
