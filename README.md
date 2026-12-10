@@ -36,15 +36,15 @@ This project was created and is maintained with
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 8.1h | 48.2h | 143.5h | ~1887h* |
+| Screen time (Mac) | 3.5h | 40.6h | 141.1h | ~1866h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 2.6h | 17.5h | 45.9h | 45.9h |
-| Interactive AI generation | 16.2h | 54.4h | 107.0h | 107.0h |
+| Interactive human attention | 1.7h | 14.0h | 47.6h | 47.6h |
+| Interactive AI generation | 9.1h | 51.9h | 116.1h | 116.1h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 1.6h | 8.8h | 54.7h | 54.7h |
-| Additive observed work | 20.4h | 80.7h | 207.5h | 207.5h |
-| Interactive sessions | 31 | 92 | 124 | 124 |
-| Worker sessions | 18 | 69 | 746 | 746 |
+| Worker/headless AI generation | 3.5h | 10.3h | 58.2h | 58.2h |
+| Additive observed work | 14.4h | 76.2h | 221.9h | 221.9h |
+| Interactive sessions | 9 | 76 | 124 | 124 |
+| Worker sessions | 9 | 47 | 746 | 746 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -54,7 +54,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 21 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 22 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -102,7 +102,7 @@ _10,294.0M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-10 04:52 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-10 07:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
