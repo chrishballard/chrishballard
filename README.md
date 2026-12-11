@@ -39,10 +39,10 @@ This project was created and is maintained with
 | Screen time (Mac) | 5.5h | 35h | 136.2h | ~1871h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
 | Interactive human attention | 1.5h | 10.7h | 49.1h | 49.1h |
-| Interactive AI generation | 7.1h | 52.5h | 123.1h | 123.1h |
+| Interactive AI generation | 7.1h | 51.5h | 123.1h | 123.1h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 6.4h | 16.6h | 64.6h | 64.6h |
-| Additive observed work | 15.0h | 79.8h | 236.9h | 236.9h |
+| Additive observed work | 15.0h | 78.8h | 236.9h | 236.9h |
 | Interactive sessions | 8 | 74 | 131 | 131 |
 | Worker sessions | 16 | 58 | 762 | 762 |
 
@@ -102,7 +102,7 @@ _10,754.0M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-11 07:15 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-11 17:43 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
