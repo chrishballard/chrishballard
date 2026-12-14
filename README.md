@@ -60,31 +60,31 @@ _AI session 365-day totals cover 26 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 51,180 | 287K | 25.9M | 9,653.1M | 299.6M | 97.0% | 590 | 223.9h |
+| claude-opus-5-5 | 51,276 | 287K | 25.9M | 9,667.3M | 300.2M | 97.0% | 590 | 225.0h |
 | claude-sonnet-5-5 | 6,721 | 14K | 4.0M | 874.5M | 44.5M | 95.1% | 273 | 30.0h |
-| claude-haiku-5-5 | 355 | 1K | 2.7M | 67K | 25.9M | 0.3% | 150 | 9.1h |
+| claude-haiku-5-5 | 356 | 1K | 2.7M | 67K | 26.0M | 0.3% | 150 | 9.1h |
 | gemini-pro-latest | 18 | 1.2M | 6K | 0 | 0 | 0.0% | 18 | 0.2h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **58,277** | **1.5M** | **32.7M** | **10,527.7M** | **370.2M** | **96.6%** | **900** | **263.1h** |
+| **Total** | **58,374** | **1.5M** | **32.8M** | **10,541.9M** | **370.9M** | **96.6%** | **900** | **264.2h** |
 
-_10,932.3M total tokens processed. 96.6% cache hit rate._
+_10,947.2M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 51,180 | 287K | 25.9M | 9,653.1M | 299.6M | 97.0% | 590 | 223.9h |
+| claude-opus-5-5 | 51,276 | 287K | 25.9M | 9,667.3M | 300.2M | 97.0% | 590 | 225.0h |
 | claude-sonnet-5-5 | 6,721 | 14K | 4.0M | 874.5M | 44.5M | 95.1% | 273 | 30.0h |
-| claude-haiku-5-5 | 355 | 1K | 2.7M | 67K | 25.9M | 0.3% | 150 | 9.1h |
+| claude-haiku-5-5 | 356 | 1K | 2.7M | 67K | 26.0M | 0.3% | 150 | 9.1h |
 | gemini-pro-latest | 18 | 1.2M | 6K | 0 | 0 | 0.0% | 18 | 0.2h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **58,277** | **1.5M** | **32.7M** | **10,527.7M** | **370.2M** | **96.6%** | **900** | **263.1h** |
+| **Total** | **58,374** | **1.5M** | **32.8M** | **10,541.9M** | **370.9M** | **96.6%** | **900** | **264.2h** |
 
-_10,932.3M total tokens processed. 96.6% cache hit rate._
+_10,947.2M total tokens processed. 96.6% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -102,7 +102,7 @@ _10,932.3M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-14 21:12 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-14 22:16 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
