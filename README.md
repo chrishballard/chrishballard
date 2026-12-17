@@ -39,11 +39,11 @@ This project was created and is maintained with
 | Screen time (Mac) | 9.5h | 29.4h | 129.5h | ~1803h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
 | Interactive human attention | 0.1h | 5.2h | 52.8h | 52.8h |
-| Interactive AI generation | 2.9h | 22.7h | 138.8h | 138.8h |
+| Interactive AI generation | 4.0h | 23.8h | 139.9h | 139.9h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 13.5h | 21.8h | 57.4h | 80.0h |
-| Additive observed work | 16.4h | 49.7h | 249.0h | 271.6h |
-| Interactive sessions | 11 | 36 | 159 | 159 |
+| Additive observed work | 17.5h | 50.8h | 250.1h | 272.7h |
+| Interactive sessions | 13 | 38 | 161 | 161 |
 | Worker sessions | 18 | 39 | 712 | 785 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
@@ -60,31 +60,31 @@ _AI session 365-day totals cover 29 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 52,035 | 288K | 26.2M | 9,791.1M | 303.9M | 97.0% | 597 | 232.8h |
-| claude-sonnet-5-5 | 9,281 | 19K | 5.1M | 1,283.4M | 53.1M | 96.0% | 293 | 45.0h |
-| claude-haiku-5-5 | 399 | 1K | 3.1M | 76K | 28.8M | 0.3% | 171 | 10.4h |
-| gemini-pro-latest | 31 | 2.0M | 9K | 0 | 0 | 0.0% | 31 | 0.3h |
+| claude-opus-5-5 | 52,040 | 288K | 26.2M | 9,792.0M | 304.1M | 97.0% | 597 | 235.2h |
+| claude-sonnet-5-5 | 9,480 | 19K | 5.2M | 1,318.1M | 54.0M | 96.1% | 293 | 46.3h |
+| claude-haiku-5-5 | 401 | 1K | 3.1M | 76K | 28.9M | 0.3% | 171 | 10.4h |
+| gemini-pro-latest | 33 | 2.2M | 9K | 0 | 0 | 0.0% | 33 | 0.3h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **61,749** | **2.3M** | **34.6M** | **11,074.7M** | **386.0M** | **96.6%** | **941** | **288.5h** |
+| **Total** | **61,957** | **2.5M** | **34.7M** | **11,110.2M** | **387.2M** | **96.6%** | **943** | **292.2h** |
 
-_11,497.7M total tokens processed. 96.6% cache hit rate._
+_11,534.7M total tokens processed. 96.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 52,035 | 288K | 26.2M | 9,791.1M | 303.9M | 97.0% | 597 | 232.8h |
-| claude-sonnet-5-5 | 9,281 | 19K | 5.1M | 1,283.4M | 53.1M | 96.0% | 293 | 45.0h |
-| claude-haiku-5-5 | 399 | 1K | 3.1M | 76K | 28.8M | 0.3% | 171 | 10.4h |
-| gemini-pro-latest | 31 | 2.0M | 9K | 0 | 0 | 0.0% | 31 | 0.3h |
+| claude-opus-5-5 | 52,040 | 288K | 26.2M | 9,792.0M | 304.1M | 97.0% | 597 | 235.2h |
+| claude-sonnet-5-5 | 9,480 | 19K | 5.2M | 1,318.1M | 54.0M | 96.1% | 293 | 46.3h |
+| claude-haiku-5-5 | 401 | 1K | 3.1M | 76K | 28.9M | 0.3% | 171 | 10.4h |
+| gemini-pro-latest | 33 | 2.2M | 9K | 0 | 0 | 0.0% | 33 | 0.3h |
 | claude-haiku-4-5 | 1 | 3 | 4 | 0 | 80K | 0.0% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **61,749** | **2.3M** | **34.6M** | **11,074.7M** | **386.0M** | **96.6%** | **941** | **288.5h** |
+| **Total** | **61,957** | **2.5M** | **34.7M** | **11,110.2M** | **387.2M** | **96.6%** | **943** | **292.2h** |
 
-_11,497.7M total tokens processed. 96.6% cache hit rate._
+_11,534.7M total tokens processed. 96.6% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -102,7 +102,7 @@ _11,497.7M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-17 07:23 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-17 08:25 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
