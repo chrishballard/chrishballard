@@ -36,15 +36,15 @@ This project was created and is maintained with
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 9.5h | 33.4h | 136.9h | ~1847h* |
+| Screen time (Mac) | 1.4h | 34.8h | 130.9h | ~1813h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 0.2h | 3.9h | 52.1h | 53.0h |
-| Interactive AI generation | 3.1h | 19.9h | 141.3h | 143.0h |
+| Interactive human attention | 0.0h | 3.9h | 46.2h | 53.0h |
+| Interactive AI generation | 0.0h | 19.8h | 133.5h | 143.0h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Worker/headless AI generation | 3.2h | 18.7h | 56.0h | 83.3h |
-| Additive observed work | 6.6h | 42.4h | 249.5h | 279.3h |
-| Interactive sessions | 7 | 34 | 164 | 165 |
-| Worker sessions | 5 | 24 | 649 | 786 |
+| Worker/headless AI generation | 0.0h | 18.7h | 50.8h | 83.3h |
+| Additive observed work | 0.0h | 42.4h | 230.5h | 279.3h |
+| Interactive sessions | 0 | 33 | 163 | 165 |
+| Worker sessions | 0 | 23 | 528 | 786 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -101,7 +101,7 @@ _11,628.8M total tokens processed. 96.6% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-19 05:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-19 07:08 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
