@@ -1,7 +1,7 @@
 {
   "schema": "aidevops.repo-metrics.v1",
   "schema_version": 1,
-  "generated_at": "2026-12-19T19:10:06Z",
+  "generated_at": "2026-12-20T19:11:39Z",
   "tool": {
     "name": "aidevops repo-metrics",
     "version": "1.0.0"
@@ -12,9 +12,9 @@
   },
   "summary": {
     "source_files": 18,
-    "code": 844,
+    "code": 884,
     "comments": 32,
-    "blanks": 275,
+    "blanks": 282,
     "languages": 4,
     "dependencies": 0
   },
@@ -22,10 +22,10 @@
     {
       "name": "Markdown",
       "files": 12,
-      "code": 671,
+      "code": 711,
       "comments": 0,
-      "blanks": 268,
-      "percentage": 79.5,
+      "blanks": 275,
+      "percentage": 80.43,
       "color": "#083fa1"
     },
     {
@@ -34,7 +34,7 @@
       "code": 71,
       "comments": 0,
       "blanks": 0,
-      "percentage": 8.41,
+      "percentage": 8.03,
       "color": "#6e7781"
     },
     {
@@ -43,7 +43,7 @@
       "code": 65,
       "comments": 0,
       "blanks": 0,
-      "percentage": 7.7,
+      "percentage": 7.35,
       "color": "#292929"
     },
     {
@@ -52,7 +52,7 @@
       "code": 37,
       "comments": 32,
       "blanks": 7,
-      "percentage": 4.38,
+      "percentage": 4.19,
       "color": "#cb171e"
     }
   ],
