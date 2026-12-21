@@ -63,21 +63,21 @@ _Assistant session sources: Antigravity CLI (agy), Antigravity, Claude Code, Cod
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-6.3-astra | 29,204 | 76.0M | 10.7M | 3,980.6M | 0 | 98.1% | 133 | 89.8h |
-| claude-opus-5-5 | 6,567 | 28K | 5.0M | 819.3M | 38.3M | 95.5% | 264 | 18.5h |
-| claude-sonnet-5-5 | 3,269 | 6K | 1.4M | 497.3M | 12.5M | 97.5% | 211 | 17.5h |
+| claude-opus-5-5 | 6,465 | 28K | 5.0M | 805.5M | 37.5M | 95.5% | 259 | 17.2h |
+| claude-sonnet-5-5 | 3,268 | 6K | 1.4M | 497.3M | 12.5M | 97.5% | 210 | 17.5h |
 | codex-auto-review | 493 | 4.3M | 49K | 28.7M | 0 | 86.9% | 34 | 0.5h |
 | claude-sonnet-5 | 229 | 458 | 72K | 24.2M | 550K | 97.8% | 5 | 0.1h |
-| claude-haiku-5-5 | 66 | 244 | 489K | 17K | 3.7M | 0.5% | 34 | 1.7h |
+| claude-haiku-5-5 | 65 | 240 | 481K | 17K | 3.6M | 0.5% | 34 | 1.7h |
 | gemini-pro-latest | 17 | 1.1M | 3K | 0 | 0 | 0.0% | 17 | 0.2h |
-| **Total** | **39,845** | **81.5M** | **17.8M** | **5,350.3M** | **55.2M** | **97.5%** | **676** | **128.4h** |
+| **Total** | **39,741** | **81.5M** | **17.7M** | **5,336.6M** | **54.2M** | **97.5%** | **670** | **127.1h** |
 
-_5,504.9M total tokens processed. 97.5% cache hit rate._
+_5,490.2M total tokens processed. 97.5% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 48,173 | 114K | 28.2M | 8,891.2M | 362.4M | 96.1% | 1,496 | 153.8h |
+| claude-opus-5-5 | 48,144 | 114K | 28.2M | 8,889.3M | 362.2M | 96.1% | 1,493 | 153.8h |
 | gpt-6.3-astra | 29,204 | 76.0M | 10.7M | 3,980.6M | 0 | 98.1% | 133 | 89.8h |
 | claude-sonnet-5-5 | 9,369 | 19K | 5.1M | 1,291.2M | 56.3M | 95.8% | 1,015 | 39.7h |
 | claude-sonnet-5 | 928 | 1K | 338K | 97.4M | 2.6M | 97.3% | 25 | 0.4h |
@@ -88,9 +88,9 @@ _5,504.9M total tokens processed. 97.5% cache hit rate._
 | gemini-4-hydrogen | 9 | 51K | 4K | 249K | 0 | 83.0% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **88,832** | **84.0M** | **48.0M** | **14,314.1M** | **460.4M** | **96.3%** | **2,829** | **295.6h** |
+| **Total** | **88,803** | **84.0M** | **47.9M** | **14,312.2M** | **460.2M** | **96.3%** | **2,826** | **295.5h** |
 
-_14,906.7M total tokens processed. 96.3% cache hit rate._
+_14,904.6M total tokens processed. 96.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -122,12 +122,12 @@ _42,720.1M total tokens processed. 97.1% cache hit rate._
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Claude Code | 24,093 | 5,312.7M | 137,296 | 31,787.7M | 3,155 |
-| OpenCode | 34,902 | 5,474.2M | 42,738 | 6,812.7M | 949 |
+| OpenCode | 34,873 | 5,472.1M | 42,738 | 6,812.7M | 949 |
 | Codex | 29,166 | 4,044.5M | 29,166 | 4,044.5M | 159 |
 | OpenCode 2 | 531 | 56.0M | 531 | 56.0M | 8 |
 | Antigravity | 139 | 19.0M | 139 | 19.0M | 5 |
 | Antigravity CLI (agy) | 1 | 38K | 1 | 38K | 1 |
-| **Total** | **88,832** | **14,906.7M** | **209,871** | **42,720.1M** | **4,277** |
+| **Total** | **88,803** | **14,904.6M** | **209,871** | **42,720.1M** | **4,277** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -147,7 +147,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-21 21:43 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-21 22:05 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
