@@ -62,22 +62,22 @@ _Assistant session sources: Antigravity CLI (agy), Antigravity, Claude Code, Cod
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| gpt-6.3-astra | 29,204 | 76.0M | 10.7M | 3,980.6M | 0 | 98.1% | 133 | 89.8h |
-| claude-opus-5-5 | 6,275 | 27K | 4.9M | 783.1M | 36.5M | 95.5% | 251 | 16.5h |
-| claude-sonnet-5-5 | 3,265 | 6K | 1.4M | 497.3M | 12.5M | 97.5% | 207 | 17.5h |
+| gpt-6.3-astra | 28,486 | 73.9M | 10.4M | 3,895.7M | 0 | 98.1% | 129 | 88.1h |
+| claude-opus-5-5 | 5,940 | 27K | 4.7M | 741.7M | 35.2M | 95.5% | 244 | 15.5h |
+| claude-sonnet-5-5 | 3,170 | 6K | 1.3M | 481.7M | 11.9M | 97.6% | 206 | 17.2h |
 | codex-auto-review | 493 | 4.3M | 49K | 28.7M | 0 | 86.9% | 34 | 0.5h |
 | claude-sonnet-5 | 229 | 458 | 72K | 24.2M | 550K | 97.8% | 5 | 0.1h |
-| claude-haiku-5-5 | 65 | 240 | 481K | 17K | 3.6M | 0.5% | 34 | 1.7h |
+| claude-haiku-5-5 | 61 | 224 | 447K | 17K | 3.4M | 0.5% | 33 | 1.5h |
 | gemini-pro-latest | 17 | 1.1M | 3K | 0 | 0 | 0.0% | 17 | 0.2h |
-| **Total** | **39,548** | **81.5M** | **17.6M** | **5,314.1M** | **53.3M** | **97.5%** | **659** | **126.4h** |
+| **Total** | **38,396** | **79.4M** | **17.1M** | **5,172.2M** | **51.1M** | **97.5%** | **647** | **123.2h** |
 
-_5,466.6M total tokens processed. 97.5% cache hit rate._
+_5,320.1M total tokens processed. 97.5% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 48,127 | 114K | 28.2M | 8,885.3M | 361.8M | 96.1% | 1,491 | 153.8h |
+| claude-opus-5-5 | 48,109 | 114K | 28.2M | 8,884.1M | 361.5M | 96.1% | 1,488 | 153.7h |
 | gpt-6.3-astra | 29,204 | 76.0M | 10.7M | 3,980.6M | 0 | 98.1% | 133 | 89.8h |
 | claude-sonnet-5-5 | 9,369 | 19K | 5.1M | 1,291.2M | 56.3M | 95.8% | 1,015 | 39.7h |
 | claude-sonnet-5 | 928 | 1K | 338K | 97.4M | 2.6M | 97.3% | 25 | 0.4h |
@@ -88,9 +88,9 @@ _5,466.6M total tokens processed. 97.5% cache hit rate._
 | gemini-4-hydrogen | 9 | 51K | 4K | 249K | 0 | 83.0% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **88,786** | **84.0M** | **47.9M** | **14,308.2M** | **459.8M** | **96.3%** | **2,824** | **295.5h** |
+| **Total** | **88,768** | **84.0M** | **47.9M** | **14,307.0M** | **459.6M** | **96.3%** | **2,821** | **295.5h** |
 
-_14,900.2M total tokens processed. 96.3% cache hit rate._
+_14,898.7M total tokens processed. 96.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -122,12 +122,12 @@ _42,720.1M total tokens processed. 97.1% cache hit rate._
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Claude Code | 24,081 | 5,308.7M | 137,296 | 31,787.7M | 3,155 |
-| OpenCode | 34,868 | 5,471.7M | 42,738 | 6,812.7M | 949 |
+| OpenCode | 34,850 | 5,470.3M | 42,738 | 6,812.7M | 949 |
 | Codex | 29,166 | 4,044.5M | 29,166 | 4,044.5M | 159 |
 | OpenCode 2 | 531 | 56.0M | 531 | 56.0M | 8 |
 | Antigravity | 139 | 19.0M | 139 | 19.0M | 5 |
 | Antigravity CLI (agy) | 1 | 38K | 1 | 38K | 1 |
-| **Total** | **88,786** | **14,900.2M** | **209,871** | **42,720.1M** | **4,277** |
+| **Total** | **88,768** | **14,898.7M** | **209,871** | **42,720.1M** | **4,277** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -147,7 +147,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-21 23:09 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-22 00:11 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
