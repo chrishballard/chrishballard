@@ -65,28 +65,28 @@ _Assistant session sources: Antigravity CLI (agy), Antigravity, Claude Code, Cod
 | gpt-6.3-astra | 1,234 | 26.2M | 5.9M | 47.3M | 0 | 64.3% | 767 | 24.0h |
 | claude-opus-5-6 | 1,037 | 2K | 13.4M | 57.6M | 55.3M | 51.0% | 779 | 14.4h |
 | claude-fable-5-2 | 929 | 1K | 1.0M | 161.4M | 12.5M | 92.8% | 82 | 1.3h |
-| claude-opus-5-5 | 527 | 1K | 483K | 64.9M | 2.8M | 95.8% | 24 | 0.8h |
+| claude-opus-5-5 | 532 | 1K | 486K | 65.1M | 2.8M | 95.7% | 25 | 0.8h |
 | codex-auto-review | 100 | 258K | 7K | 3.0M | 0 | 92.2% | 6 | 0.1h |
 | claude-sonnet-5 | 91 | 182 | 41K | 10.1M | 276K | 97.3% | 2 | 0.0h |
 | gemini-pro-latest | 81 | 3.0M | 20K | 131K | 0 | 4.1% | 81 | 1.1h |
-| claude-sonnet-5-5 | 25 | 50 | 2K | 310K | 362K | 46.1% | 23 | 0.0h |
+| claude-sonnet-5-5 | 28 | 56 | 5K | 312K | 392K | 44.3% | 26 | 0.0h |
 | claude-haiku-5-5 | 11 | 22 | 10K | 50K | 137K | 26.8% | 8 | 0.0h |
 | claude-sonnet-5-6 | 5 | 10 | 7K | 139K | 296K | 32.0% | 5 | 0.0h |
 | gpt-6-luna | 3 | 23K | 212 | 44K | 0 | 65.4% | 1 | 0.0h |
-| **Total** | **4,043** | **29.6M** | **20.9M** | **345.2M** | **71.8M** | **77.3%** | **1,776** | **41.8h** |
+| **Total** | **4,051** | **29.6M** | **21.0M** | **345.4M** | **71.9M** | **77.3%** | **1,780** | **41.8h** |
 
-_467.7M total tokens processed. 77.3% cache hit rate._
+_468.0M total tokens processed. 77.3% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 34,934 | 86K | 20.8M | 6,311.5M | 253.4M | 96.1% | 936 | 114.6h |
+| claude-opus-5-5 | 34,874 | 86K | 20.8M | 6,304.0M | 252.5M | 96.1% | 930 | 114.6h |
 | gpt-6.3-astra | 32,559 | 111.6M | 17.7M | 4,300.2M | 0 | 97.5% | 956 | 131.1h |
-| claude-sonnet-5-5 | 9,130 | 18K | 5.0M | 1,247.1M | 51.5M | 96.0% | 1,043 | 38.3h |
+| claude-sonnet-5-5 | 9,130 | 18K | 5.0M | 1,246.9M | 51.4M | 96.0% | 1,044 | 38.4h |
 | claude-opus-5-6 | 1,704 | 3K | 14.4M | 185.9M | 63.9M | 74.4% | 785 | 14.7h |
 | claude-fable-5-2 | 929 | 1K | 1.0M | 161.4M | 12.5M | 92.8% | 82 | 1.3h |
-| claude-sonnet-5 | 732 | 1K | 265K | 79.4M | 2.0M | 97.5% | 17 | 0.3h |
+| claude-sonnet-5 | 683 | 1K | 247K | 73.7M | 1.8M | 97.5% | 16 | 0.3h |
 | codex-auto-review | 593 | 4.6M | 57K | 31.8M | 0 | 87.4% | 40 | 0.6h |
 | claude-haiku-5-5 | 389 | 1K | 2.7M | 237K | 23.9M | 1.0% | 196 | 9.0h |
 | gemini-4-neon | 131 | 1.1M | 124K | 17.4M | 0 | 93.7% | 5 | 0.4h |
@@ -96,18 +96,18 @@ _467.7M total tokens processed. 77.3% cache hit rate._
 | gpt-6-luna | 3 | 23K | 212 | 44K | 0 | 65.4% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **81,236** | **123.0M** | **62.3M** | **12,336.0M** | **407.7M** | **95.9%** | **4,040** | **311.9h** |
+| **Total** | **81,127** | **123.0M** | **62.2M** | **12,322.6M** | **406.6M** | **95.9%** | **4,034** | **311.8h** |
 
-_12,929.1M total tokens processed. 95.9% cache hit rate._
+_12,914.6M total tokens processed. 95.9% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 127,012 | 350K | 98.5M | 28,668.9M | 785.0M | 97.3% | 2,262 | 271.2h |
+| claude-opus-5-5 | 127,017 | 350K | 98.5M | 28,669.1M | 785.1M | 97.3% | 2,263 | 271.2h |
 | gpt-6.3-astra | 32,559 | 111.6M | 17.7M | 4,300.2M | 0 | 97.5% | 956 | 131.1h |
 | claude-opus-5 | 22,321 | 250K | 18.6M | 3,619.6M | 89.6M | 97.6% | 213 | 38.4h |
-| claude-sonnet-5-5 | 11,203 | 23K | 6.0M | 1,444.0M | 71.0M | 95.3% | 1,240 | 48.7h |
+| claude-sonnet-5-5 | 11,206 | 23K | 6.1M | 1,444.0M | 71.0M | 95.3% | 1,243 | 48.8h |
 | claude-fable-5 | 9,845 | 749K | 11.4M | 1,584.2M | 56.2M | 96.5% | 139 | 11.8h |
 | claude-fable-5-1 | 4,214 | 210K | 8.1M | 954.0M | 42.6M | 95.7% | 75 | 7.8h |
 | claude-fable-5-2 | 3,713 | 8K | 4.1M | 750.3M | 34.0M | 95.7% | 165 | 4.4h |
@@ -124,21 +124,21 @@ _12,929.1M total tokens processed. 95.9% cache hit rate._
 | gpt-6-luna | 3 | 23K | 212 | 44K | 0 | 65.4% | 1 | 0.0h |
 | gpt-5.4 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **215,540** | **124.5M** | **183.9M** | **41,728.7M** | **1,183.2M** | **97%** | **6,073** | **543.1h** |
+| **Total** | **215,548** | **124.5M** | **183.9M** | **41,728.9M** | **1,183.3M** | **97%** | **6,077** | **543.1h** |
 
-_43,220.4M total tokens processed. 97% cache hit rate._
+_43,220.7M total tokens processed. 97% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Claude Code | 20,813 | 4,076.2M | 139,426 | 31,919.1M | 4,040 |
+| Claude Code | 20,704 | 4,061.7M | 139,434 | 31,919.4M | 4,044 |
 | OpenCode | 27,128 | 4,367.6M | 42,819 | 6,816.0M | 1,030 |
 | Codex | 30,161 | 4,090.8M | 30,161 | 4,090.8M | 926 |
 | OpenCode 2 | 2,994 | 375.4M | 2,994 | 375.4M | 71 |
 | Antigravity | 139 | 19.0M | 139 | 19.0M | 5 |
 | Antigravity CLI (agy) | 1 | 38K | 1 | 38K | 1 |
-| **Total** | **81,236** | **12,929.1M** | **215,540** | **43,220.4M** | **6,073** |
+| **Total** | **81,127** | **12,914.6M** | **215,548** | **43,220.7M** | **6,077** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -158,7 +158,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-31 14:06 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-31 15:10 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
